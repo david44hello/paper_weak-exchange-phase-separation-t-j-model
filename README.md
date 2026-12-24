@@ -1,0 +1,24 @@
+# Light Doping Splits the 3D t-J Model into Hole-Free and Hole-Rich Phases at Every Fixed Weak Exchange
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-24)  
+**Permanent record:** https://mathpreprints.org/TNHXL.LSBCJ  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25595350  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25595349
+
+## Abstract
+
+We consider the t-J model on the simple cubic lattice in the thermodynamic limit, for a fixed small ratio J/t. Emery, Kivelson and Lin argued in 1990 that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove this for the t-J model in three dimensions: there is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the energy per site of the ground states is exactly an affine function of the density of holes on an interval [0, δ_J] with δ_J > 0. As J/t → 0, the number δ_J (J/t)^(-3/5) converges to a constant ρ_*, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. The two phases are seen in space: for every ν > 0 and small fixed J/t, if the density of holes is at most (1-ν) ρ_* (J/t)^(3/5), then a suitable cube size and translation make the expected fraction of cubes with an intermediate density of holes arbitrarily small. So nearly every cube has either almost no holes, or at least the density (1-ν) ρ_* (J/t)^(3/5). The proof is a contour argument for strongly correlated states at a fixed value of J/t. The contours are defined by the numbers of holes in blocks on infinitely many scales. An essential step joins quantum states along a surface, with explicit local error bounds that are small compared with the contour gain in the application.
+
+## Contents
+
+- `paper/weak_exchange_t_j_model_v1.pdf`: the paper (v1, 38 pages).
+- `paper/weak_exchange_t_j_model_v1.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
