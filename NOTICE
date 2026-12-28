@@ -1,0 +1,19 @@
+Copyright (C) Dave Goel 2026--now.
+
+The new Lean work and documentation are subject to LICENSE. Earlier
+files and portions by Dave Goel retain their Apache-2.0 terms. The
+full Apache License is reproduced in THIRD_PARTY/Apache-2.0.txt.
+
+The unmodified modules under lean/HubbardCoexistence, lean/HubbardDoping,
+lean/HubbardTexture, lean/HubbardPlane, lean/HubbardFerro and
+lean/HubbardSurface are from revision 595efa3b of the earlier proof
+library at
+https://github.com/david44hello/paper_energy-of-doped-holes-hubbard-model/tree/595efa3be2f2eab785302694a5e09c3618904da0/lean
+
+Under lean/WeakExchange, the Flex modules adapt the cell, wall, flip,
+angle and one-body arguments to rectangular partitions with variable
+interval lengths. The fixed-translation estimates adapt the earlier
+hopping arguments to spatially weighted states. The original material
+in those adaptations keeps the same grant as in revision 595efa3b.
+The verification scripts under lean/scripts adapt the earlier Apache
+scripts to this package's two statements, namespaces and claim map.
