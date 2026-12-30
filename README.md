@@ -1,20 +1,29 @@
 # Light Doping Splits the 3D t-J Model into Hole-Free and Hole-Rich Phases at Every Fixed Weak Exchange
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v2` (2026-12-28)  
+**Version:** `v3` (2026-12-30)  
 **Permanent record:** https://mathpreprints.org/TNHXL.LSBCJ  
-**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25705469  
-**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25595349
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25790360  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25595349  
+**Hexagon Math:** https://hexagonmath.org/2612.10750
 
 ## Abstract
 
-We consider the t-J model on the simple cubic lattice in the thermodynamic limit, for a fixed small ratio J/t. Emery, Kivelson and Lin argued in 1990 that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove this for the t-J model in three dimensions: there is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the energy per site of the ground states is exactly an affine function of the density of holes on an interval [0, δ_J] with δ_J > 0. As J/t → 0, the number δ_J (J/t)^(-3/5) converges to a constant ρ_*, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. The two phases are seen in space: for every ν > 0 and small fixed J/t, if the density of holes is at most (1-ν) ρ_* (J/t)^(3/5), then a suitable cube size, which can be chosen as large as we like, and a suitable translation make the expected fraction of cubes with an intermediate density of holes arbitrarily small. So nearly every cube has either almost no holes, or at least the density (1-ν) ρ_* (J/t)^(3/5). The proof is a contour argument for strongly correlated states at a fixed value of J/t. The contours are defined by the numbers of holes in blocks on infinitely many scales. An essential step joins quantum states along a surface, with explicit local error bounds that are small compared with the contour gain in the application.
+When a few electrons are taken out of an antiferromagnetic insulator, they leave holes. Emery, Kivelson and Lin argued in 1990 for the t-J model that these holes gather: the system separates into a phase without holes and a phase that is rich in holes. For weak exchange J this was proved only in the limit in which J and the density of holes go to zero together, or up to a small relative error in the energy. We prove it on the simple cubic lattice at every fixed weak exchange. Let t be the hopping amplitude. There is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the ground state energy per site in the thermodynamic limit, as a function of the density of holes, is exactly a straight line from zero up to a density δ_J > 0. The largest such δ_J is asymptotic to ρ_* (J/t)^(3/5) as J/t → 0, with a constant ρ_* that is explicit in terms of the ground state energy of the undoped antiferromagnet. The separation is also visible in space: if J/t is small enough and the density of holes is below δ_J and not too close to it, then in the ground states nearly every cube of a suitable division into large cubes has either almost no holes, or nearly the density δ_J or more. The proof combines contours on infinitely many scales with a method for joining quantum states along a surface.
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/main/lean (checked with lake comparator and nanoda). The main results, Theorem 1.1, Corollary 1.2 and Theorem 1.3, are proved in Lean. No result of others is assumed, and no step of this paper is assumed. The separate comparison of statements covers these three results. The auxiliary results of the paper are used within the library and are not compared one by one. Not formalized: the conjectures and open questions of Section 16, which are not proved in the paper either, and the figures. Theorem numbers as in version 3 of the paper; those of versions 1 and 2 are the same.
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_weak-exchange-phase-separation-t-j-model/
 
 ## Contents
 
-- `paper/weak_exchange_t_j_model_v2.pdf`: the paper (v2, 38 pages).
-- `paper/weak_exchange_t_j_model_v2.tex`: its LaTeX source.
-- [`lean/`](lean/README.md): Lean 4 proof of the Section 1 results (Theorem 1.1, Corollary 1.2, and Theorem 1.3).
+- `paper/weak_exchange_t_j_model_v3.pdf`: the paper (v3, 48 pages).
+- `paper/weak_exchange_t_j_model_v3.tex`: its LaTeX source.
+- `paper/fig1_phase_diagram.pdf, paper/fig2_energy_and_cubes.pdf, paper/fig3_blocks.pdf, paper/fig4_joining.pdf`: the figures.
+- `lean/`: the Lean 4 formalization.
+- `THIRD_PARTY/`: required license texts for earlier or third-party material.
 - `SHA256SUMS`: checksums of the files.
 
 Earlier versions remain available at their tags.
